@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Secrets
+.env
+.env.*
+application-local.properties
+
+# Logs
+*.log
